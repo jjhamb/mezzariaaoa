@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Mahagun Mezzaria AOA</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#b8963e;--gold-light:#d4b06a;--gold-pale:#f5ead6;--ink:#1a1a18;--ink-mid:#3d3d38;--ink-muted:#7a7a72;--cream:#faf8f3;--white:#ffffff;--border:#e8e2d4;--border-light:#f0ebe0;--red:#8b2020;--green:#2a5c3a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--ink);font-size:15px;line-height:1.6}
+h1,h2,h3,h4,.serif{font-family:'Cormorant Garamond',serif}
+
+/* ═══ DESKTOP NAV ═══ */
+nav{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100;padding:0 2rem}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:60px}
+.nav-logo{display:flex;align-items:center;gap:10px}
+.nav-logo .emblem{width:36px;height:36px;border:1.5px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--gold);font-weight:600;letter-spacing:1px;flex-shrink:0}
+.nav-logo .name{font-size:20px;font-weight:600;color:var(--ink);letter-spacing:.5px}
+.nav-logo .name span{color:var(--gold)}
+.nav-links{display:flex;gap:24px;list-style:none;align-items:center}
+.nav-links a{font-size:13px;color:var(--ink-muted);text-decoration:none;letter-spacing:.3px}
+.nav-links a:hover{color:var(--gold)}
+.nav-badge{background:var(--red);color:#fff;font-size:10px;padding:2px 8px;border-radius:10px;letter-spacing:.5px;font-weight:500}
+.nav-support-btn{background:var(--gold);color:var(--white);border:none;font-size:12px;padding:6px 14px;border-radius:2px;cursor:pointer;letter-spacing:.3px}
+.nav-support-btn:hover{background:var(--gold-light)}
+
+/* ═══ TICKER ═══ */
+.ticker-bar{background:var(--gold);padding:6px 0;overflow:hidden}
+.ticker-track{display:flex;gap:48px;white-space:nowrap;animation:ticker 45s linear infinite}
+.ticker-track:hover{animation-play-state:paused}
+.ticker-item{font-size:12px;color:var(--white);letter-spacing:.3px;display:flex;align-items:center;gap:8px}
+.ticker-dot{width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.5);flex-shrink:0}
+@keyframes ticker{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ═══ HERO ═══ */
+.hero{background:var(--white);border-bottom:1px solid var(--border);padding:3rem 2rem 2.5rem}
+.hero-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 380px;gap:3rem;align-items:center}
+.hero-eyebrow{font-size:11px;letter-spacing:2px;color:var(--gold);text-transform:uppercase;margin-bottom:.75rem}
+.hero h1{font-size:48px;font-weight:300;line-height:1.1;color:var(--ink);margin-bottom:1rem}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero-sub{font-size:15px;color:var(--ink-muted);max-width:480px;line-height:1.7;margin-bottom:1.5rem}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary{background:var(--gold);color:var(--white);border:none;padding:11px 24px;font-size:13px;letter-spacing:.5px;cursor:pointer;border-radius:2px;text-decoration:none;display:inline-block}
+.btn-primary:hover{background:var(--gold-light)}
+.hero-status{background:var(--cream);border:1px solid var(--border);border-radius:4px;padding:1.25rem}
+.status-row{display:flex;align-items:center;gap:8px;margin-bottom:.75rem}
+.status-dot{width:8px;height:8px;border-radius:50%;background:var(--red);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+.status-label{font-size:12px;font-weight:500;color:var(--red);letter-spacing:.5px;text-transform:uppercase}
+.status-text{font-size:13px;color:var(--ink-muted);line-height:1.6}
+.status-divider{border:none;border-top:1px solid var(--border);margin:.75rem 0}
+.status-meta{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-muted)}
+.status-meta strong{color:var(--ink)}
+
+/* ═══ DESKTOP LAYOUT ═══ */
+.main-grid{max-width:1200px;margin:0 auto;padding:2rem;display:grid;grid-template-columns:1fr 320px;gap:2rem}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:1.25rem;padding-bottom:.75rem;border-bottom:1px solid var(--border)}
+.section-title{font-size:22px;font-weight:400}
+.section-meta{font-size:12px;color:var(--ink-muted)}
+.refresh-btn{background:none;border:1px solid var(--border);color:var(--ink-muted);font-size:11px;padding:3px 10px;cursor:pointer;border-radius:2px;font-family:'DM Sans',sans-serif}
+.refresh-btn:hover{border-color:var(--gold);color:var(--gold)}
+
+/* Tabs */
+.tab-bar{display:flex;border-bottom:1px solid var(--border);margin-bottom:1.5rem}
+.tab{padding:8px 16px;font-size:13px;color:var(--ink-muted);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;background:none;border-top:none;border-left:none;border-right:none;font-family:'DM Sans',sans-serif}
+.tab.active{color:var(--gold);border-bottom-color:var(--gold)}
+.tab-content{display:none}.tab-content.active{display:block}
+
+/* News */
+.news-grid{display:flex;flex-direction:column;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden;margin-bottom:2rem}
+.news-card{background:var(--white);padding:1.25rem}
+.news-card:hover{background:var(--cream)}
+.news-tag{font-size:10px;letter-spacing:1px;text-transform:uppercase;font-weight:500;margin-bottom:.4rem}
+.news-tag.authority{color:var(--red)}.news-tag.builder{color:#7a3d00}.news-tag.sector{color:var(--green)}
+.news-card h4{font-size:18px;font-weight:400;line-height:1.3;margin-bottom:.4rem;color:var(--ink)}
+.news-card p{font-size:13px;color:var(--ink-muted);line-height:1.6}
+.news-card-footer{display:flex;align-items:center;justify-content:space-between;margin-top:.75rem}
+.news-source{font-size:11px;color:var(--ink-muted)}
+.news-link{font-size:11px;color:var(--gold);text-decoration:none}
+.news-img{width:100%;max-height:200px;object-fit:cover;border-radius:3px;margin-bottom:.5rem}
+
+/* Property */
+.prop-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:4px;overflow:hidden;margin-bottom:2rem}
+.prop-card{background:var(--white);padding:1.25rem}
+.prop-source{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--ink-muted);margin-bottom:.5rem}
+.prop-price{font-size:28px;font-weight:300;color:var(--ink)}
+.prop-price span{font-size:14px;color:var(--ink-muted)}
+.prop-trend{font-size:12px;margin-top:.25rem}.prop-trend.up{color:var(--green)}.prop-trend.dn{color:var(--red)}
+.prop-meta{font-size:12px;color:var(--ink-muted);margin-top:.5rem}
+.prop-range{display:flex;gap:8px;margin-top:.5rem;flex-wrap:wrap}
+.prop-pill{background:var(--cream);border:1px solid var(--border);font-size:11px;padding:2px 8px;border-radius:10px;color:var(--ink-muted)}
+.spark-line{height:60px;margin-top:8px}
+
+/* Sidebar */
+.sidebar{display:flex;flex-direction:column;gap:1.5rem}
+.widget{background:var(--white);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.widget-head{padding:.875rem 1rem;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
+.widget-title{font-size:16px;font-weight:400}
+.widget-body{padding:1rem}
+.weather-main{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:1rem}
+.weather-temp{font-family:Cormorant Garamond,serif;font-size:48px;font-weight:300;line-height:1}
+.weather-desc{font-size:13px;color:var(--ink-muted);margin-top:2px}
+.weather-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.weather-stat{background:var(--cream);padding:8px;border-radius:3px}
+.weather-stat-label{font-size:10px;letter-spacing:.5px;text-transform:uppercase;color:var(--ink-muted)}
+.weather-stat-val{font-size:15px;font-weight:500;color:var(--ink);margin-top:2px}
+.event-item{display:flex;gap:10px;padding:.75rem 0;border-bottom:1px solid var(--border-light)}
+.event-item:last-child{border-bottom:none;padding-bottom:0}
+.event-date{min-width:40px;text-align:center;background:var(--cream);border-radius:3px;padding:4px;border:1px solid var(--border)}
+.event-day{font-size:22px;font-weight:300;line-height:1;color:var(--ink)}
+.event-mon{font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--ink-muted)}
+.event-info h5{font-size:13px;font-weight:500;color:var(--ink);line-height:1.3}
+.event-info p{font-size:12px;color:var(--ink-muted);margin-top:2px}
+.resto-item{display:flex;gap:10px;padding:.75rem 0;border-bottom:1px solid var(--border-light);align-items:flex-start}
+.resto-item:last-child{border-bottom:none;padding-bottom:0}
+.resto-emoji{font-size:24px;min-width:36px;text-align:center;flex-shrink:0}
+.resto-info h5{font-size:13px;font-weight:500;color:var(--ink)}
+.resto-info p{font-size:12px;color:var(--ink-muted);margin-top:2px}
+.resto-rating{display:flex;gap:2px;margin-top:3px;color:var(--gold);font-size:11px}
+
+/* About */
+.about-strip{background:var(--ink);padding:2.5rem 2rem;margin-top:1rem}
+.about-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:2rem}
+.about-col h3{font-size:18px;font-weight:300;color:rgba(255,255,255,.9);margin-bottom:.75rem}
+.about-col p,.about-col a{font-size:13px;color:rgba(255,255,255,.5);line-height:1.7}
+.about-col a{display:block;text-decoration:none}
+.about-col a:hover{color:var(--gold-light)}
+.about-divider{width:24px;height:1px;background:var(--gold);opacity:.4;margin-bottom:.75rem}
+
+footer{background:#111;padding:1rem 2rem;text-align:center}
+footer p{font-size:12px;color:rgba(255,255,255,.3);letter-spacing:.3px}
+
+/* Modal */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(20,18,14,.75);z-index:999;align-items:center;justify-content:center;padding:1rem}
+.modal-overlay.open{display:flex}
+.modal{background:var(--white);border-radius:6px;max-width:580px;width:100%;overflow:hidden;animation:modalIn .25s ease;max-height:90vh;overflow-y:auto}
+@keyframes modalIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.modal-banner{background:var(--ink);padding:2rem 2rem 1.5rem;position:relative}
+.modal-banner-eye{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
+.modal-banner h2{font-size:30px;font-weight:300;color:var(--white);line-height:1.2}
+.modal-banner h2 em{font-style:italic;color:var(--gold-light)}
+.modal-close{position:absolute;top:1rem;right:1rem;background:none;border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.6);width:28px;height:28px;border-radius:50%;cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center}
+.modal-body{padding:1.75rem 2rem 2rem}
+.appeal-para{font-size:14px;color:var(--ink-muted);line-height:1.75;margin-bottom:1rem}
+.appeal-para strong{color:var(--ink)}
+.appeal-issues{background:var(--cream);border-left:3px solid var(--gold);padding:1rem 1.25rem;border-radius:0 4px 4px 0;margin:1rem 0}
+.appeal-issues ul{list-style:none;padding:0}
+.appeal-issues li{font-size:13px;color:var(--ink-muted);padding:3px 0;display:flex;align-items:flex-start;gap:8px}
+.appeal-issues li::before{content:'·';color:var(--gold);font-size:18px;line-height:1.2;flex-shrink:0}
+.modal-cta-box{background:var(--gold-pale);border:1px solid rgba(212,176,106,.3);border-radius:4px;padding:1.25rem;margin-top:1.25rem;text-align:center}
+.modal-cta-box p{font-size:13px;color:var(--ink-muted);margin-bottom:.75rem}
+.modal-cta-box strong{font-size:14px;color:var(--ink);display:block;margin-bottom:.25rem}
+.modal-email{font-size:20px;color:var(--gold);letter-spacing:.5px;display:block;margin-bottom:1rem}
+.modal-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.btn-modal-primary{background:var(--gold);color:var(--white);border:none;padding:10px 22px;font-size:13px;cursor:pointer;border-radius:2px;text-decoration:none;display:inline-block}
+.btn-modal-ghost{background:transparent;color:var(--ink);border:1px solid var(--border);padding:10px 22px;font-size:13px;cursor:pointer;border-radius:2px;text-decoration:none;display:inline-block}
+.modal-note{font-size:11px;color:var(--ink-muted);margin-top:.75rem;line-height:1.6}
+
+/* ═══ MOBILE ═══ */
+.tabbar{display:none;position:fixed;bottom:0;left:0;right:0;background:var(--white);border-top:1px solid var(--border);justify-content:space-around;z-index:100;padding:.2rem 0 env(safe-area-inset-bottom)}
+.tab-btn{display:flex;flex-direction:column;align-items:center;gap:.1rem;padding:.25rem .5rem;border:none;background:0;color:var(--ink-muted);font-size:.55rem;font-family:'DM Sans',sans-serif;cursor:pointer;min-width:48px}
+.tab-btn.active{color:var(--gold)}
+.tab-icon{font-size:1.2rem}
+
+@media(max-width:768px){
+  body{padding-bottom:64px}
+  nav{padding:.6rem .8rem}
+  .nav-inner{flex-direction:column;height:auto;align-items:flex-start;gap:.4rem}
+  .nav-links{display:flex;gap:12px;flex-wrap:wrap}
+  .nav-links a{font-size:12px;padding:4px 0}
+  .hamburger{display:none}
+  .hero{padding:1.5rem .8rem}
+  .hero-inner{grid-template-columns:1fr;gap:1.5rem}
+  .hero h1{font-size:30px}
+  .hero-sub{font-size:14px}
+  .hero-status{margin-top:0}
+  .btn-primary{width:100%;text-align:center;font-size:14px;padding:12px 20px}
+  .main-grid{grid-template-columns:1fr;padding:.8rem;gap:1rem}
+  .sidebar{display:contents}
+  .prop-grid{grid-template-columns:1fr 1fr}
+  .section-title{font-size:19px}
+  .news-card{padding:.85rem}
+  .news-card h4{font-size:16px}
+  .about-inner{grid-template-columns:1fr;gap:1.5rem}
+  .about-strip{padding:1.5rem .8rem}
+  .modal{border-radius:12px 12px 0 0;max-height:92vh}
+  .modal-banner{padding:1.5rem 1.25rem 1.25rem}
+  .modal-banner h2{font-size:24px}
+  .modal-body{padding:1.25rem}
+  .modal-actions{flex-direction:column}
+  .btn-modal-primary,.btn-modal-ghost{width:100%;text-align:center;font-size:14px;padding:12px 20px}
+  .tabbar{display:flex}
+}
+</style>
+</head>
+<body>
+<!-- MODAL -->
+<div class="modal-overlay" id="supportModal" onclick="if(event.target===this)closeModal()">
+  <div class="modal">
+    <div class="modal-banner">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div class="modal-banner-eye">Stand Up · Be Counted</div>
+      <h2>Your voice matters.<br><em>Join the movement.</em></h2>
+    </div>
+    <div class="modal-body">
+      <p class="appeal-para">Dear Fellow Resident of <strong>Mahagun Mezzaria</strong>,<br><br>We are reaching out with a heartfelt appeal — and we are delighted to share that the response has been <strong>overwhelming</strong>. Residents across towers are stepping forward in solidarity, because the time to act is now.</p>
+      <p class="appeal-para">Years of mismanagement by <strong>Nexgen Infracon / Mahagun India</strong> have left us without a legitimate, legally recognised residents' body — meaning no accountability, no recourse, and no united voice. Residents continue to suffer on account of:</p>
+      <div class="appeal-issues"><ul>
+        <li>Maintenance funds collected but services absent or deteriorating</li>
+        <li>Incomplete common areas, landscaping, and promised amenities</li>
+        <li>Safety and security gaps left unaddressed by the builder</li>
+        <li>Arbitrary charges with no transparent accounting</li>
+        <li>Pending RERA obligations deliberately left unfulfilled</li>
+        <li>No handover of society management to residents despite full possession</li>
+      </ul></div>
+      <p class="appeal-para">The AOA — once registered — will give us <strong>legal standing</strong> to demand accountability, audit funds, and govern our own home. Every signature counts. Together we are stronger.</p>
+      <div class="modal-cta-box">
+        <strong>How to add your support</strong>
+        <p>Download the Consent Form, fill in your owner details, sign it, and email the scanned copy to:</p>
+        <span class="modal-email">mahagunmezzariaaoa@gmail.com</span>
+        <div class="modal-actions">
+          <a class="btn-modal-primary" href="Consent_Form.pdf" download>⬇ Download Consent Form</a>
+          <a class="btn-modal-ghost" href="mailto:mahagunmezzariaaoa@gmail.com">Open Email Client</a>
+        </div>
+        <p class="modal-note">⚠ Only <strong>registered owners</strong> are eligible to submit the consent form. Tenants are requested to share this with their respective flat owners. All information shared is strictly confidential and used solely for AOA registration purposes.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav><div class="nav-inner">
+  <div class="nav-logo">
+    <div class="emblem">AOA</div>
+    <div class="name">Mahagun Mezzaria <span>AOA</span></div>
+  </div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#news">News</a></li>
+    <li><a href="#property">Property Rates</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#dining">Dining</a></li>
+    <li><a href="mailto:mahagunmezzariaaoa@gmail.com">Contact</a></li>
+    <li><span class="nav-badge">Registration Pending</span></li>
+    <li><button class="nav-support-btn" onclick="openModal()">✊ Support AOA</button></li>
+  </ul>
+</div></nav>
+
+<!-- TICKER -->
+<div class="ticker-bar"><div class="ticker-track" id="ticker">
+  <span class="ticker-item"><span class="ticker-dot"></span>Mahagun Mezzaria AOA registration in progress — Sector 78, Noida</span>
+  <span class="ticker-item"><span class="ticker-dot"></span>Overwhelming resident support — sign your consent form today</span>
+  <span class="ticker-item"><span class="ticker-dot"></span>Builder Nexgen Infracon / Mahagun India — accountability demanded</span>
+  <span class="ticker-item"><span class="ticker-dot"></span>Download Consent Form · Email to mahagunmezzariaaoa@gmail.com</span>
+  <span class="ticker-item"><span class="ticker-dot"></span>Mahagun Mezzaria AOA registration in progress — Sector 78, Noida</span>
+  <span class="ticker-item"><span class="ticker-dot"></span>Overwhelming resident support — sign your consent form today</span>
+  <span class="ticker-item"><span class="ticker-dot"></span>Builder Nexgen Infracon / Mahagun India — accountability demanded</span>
+  <span class="ticker-item"><span class="ticker-dot"></span>Download Consent Form · Email to mahagunmezzariaaoa@gmail.com</span>
+</div></div>
+
+<!-- HERO -->
+<div class="hero"><div class="hero-inner">
+  <div>
+    <div class="hero-eyebrow">Mahagun Mezzaria · Sector 78, Noida</div>
+    <h1>One Voice.<br>One <em>Community.</em><br>Our Home.</h1>
+    <p class="hero-sub">The Mahagun Mezzaria AOA is the residents' collective — working towards registered AOA status, transparent builder accountability, and a thriving, well-governed community.</p>
+    <div class="hero-actions"><button class="btn-primary" onclick="openModal()">✊ Support AOA Registration</button></div>
+  </div>
+  <div class="hero-status">
+    <div class="status-row"><div class="status-dot"></div><div class="status-label">AOA Status · Active Pursuit</div></div>
+    <div class="status-text">Registration proceedings underway. Builder resistance documented. Residents' rights under the UP Apartment Act are being actively pursued.</div>
+    <hr class="status-divider">
+    <div class="status-meta"><div><strong>Builder</strong><br>Nexgen Infracon / Mahagun India</div><div style="text-align:right"><strong>Location</strong><br>Sector 78, Noida</div></div>
+    <hr class="status-divider">
+    <div style="font-size:12px;color:var(--ink-muted)">📧 mahagunmezzariaaoa@gmail.com &nbsp;·&nbsp; 🌐 mezzariaaoa.in</div>
+  </div>
+</div></div>
+
+<!-- MAIN -->
+<div class="main-grid">
+  <div>
+    <!-- NEWS -->
+    <div class="section-head" id="news">
+      <div class="section-title">Latest News</div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <span class="section-meta" id="newsTime">Loading…</span>
+        <button class="refresh-btn" onclick="loadNews()">↻ Refresh</button>
+      </div>
+    </div>
+    <div class="tab-bar">
+      <button class="tab active" onclick="switchTab('noida',event)">Noida Authority</button>
+      <button class="tab" onclick="switchTab('builder',event)">Builder News</button>
+      <button class="tab" onclick="switchTab('sector',event)">Sector 78</button>
+    </div>
+    <div id="tab-noida" class="tab-content active"><div class="news-grid" id="news-noida"><div class="news-card" style="color:var(--ink-muted);font-size:13px;padding:1.5rem">Loading news…</div></div></div>
+    <div id="tab-builder" class="tab-content"><div class="news-grid" id="news-builder"><div class="news-card" style="color:var(--ink-muted);font-size:13px;padding:1.5rem">Loading…</div></div></div>
+    <div id="tab-sector" class="tab-content"><div class="news-grid" id="news-sector"><div class="news-card" style="color:var(--ink-muted);font-size:13px;padding:1.5rem">Loading…</div></div></div>
+
+    <!-- PROPERTY -->
+    <div class="section-head" id="property">
+      <div class="section-title">Market Indicators</div>
+      <button class="refresh-btn" onclick="loadProperty()">↻ Refresh</button>
+    </div>
+    <div id="prop-grid"><div style="padding:1.5rem;color:var(--ink-muted);font-size:13px;background:var(--white);border:1px solid var(--border);border-radius:4px">Loading market data…</div></div>
+  </div>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <div class="widget" id="weather-widget">
+      <div class="widget-head"><div class="widget-title">Noida Weather</div><button class="refresh-btn" onclick="loadWeather()">↻</button></div>
+      <div class="widget-body" id="weather-body"><div style="color:var(--ink-muted);font-size:13px">Loading…</div></div>
+    </div>
+    <div class="widget" id="events">
+      <div class="widget-head"><div class="widget-title">Events in Noida</div><button class="refresh-btn" onclick="loadEvents()">↻</button></div>
+      <div class="widget-body" id="events-body"><div style="color:var(--ink-muted);font-size:13px">Loading…</div></div>
+    </div>
+    <div class="widget" id="dining">
+      <div class="widget-head"><div class="widget-title">Near Mahagun Mezzaria</div><span style="font-size:11px;color:var(--ink-muted)">Restaurants &amp; Cafés</span></div>
+      <div class="widget-body" id="dining-body"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div class="about-strip"><div class="about-inner">
+  <div class="about-col">
+    <div class="about-divider"></div>
+    <h3>About Mahagun Mezzaria AOA</h3>
+    <p>An independent residents' association for Mahagun Mezzaria, Sector 78 Noida — formed to secure legal rights, improve society governance, and hold the builder accountable.</p>
+  </div>
+  <div class="about-col">
+    <div class="about-divider"></div>
+    <h3>Quick Links</h3>
+    <a href="#" onclick="openModal();return false">Register Your Support</a>
+    <a href="Consent_Form.pdf" download>Download Consent Form</a>
+    <a href="#">UP Apartment Act — Your Rights</a>
+    <a href="#">Noida Authority Portal</a>
+  </div>
+  <div class="about-col">
+    <div class="about-divider"></div>
+    <h3>Contact the Committee</h3>
+    <p>Write to us and we will respond within 48 hours.</p>
+    <a href="mailto:mahagunmezzariaaoa@gmail.com" style="color:var(--gold-light);margin-top:.5rem">mahagunmezzariaaoa@gmail.com</a>
+    <p style="margin-top:.75rem">Mahagun Mezzaria Society<br>Sector 78, Noida, Uttar Pradesh</p>
+  </div>
+</div></div>
+
+<footer><p>© 2025 Mahagun Mezzaria AOA · Sector 78, Noida · mezzariaaoa.in · Not affiliated with Nexgen Infracon or Mahagun India</p></footer>
+
+<!-- TAB BAR (mobile) -->
+<div class="tabbar">
+  <button class="tab-btn active" id="tb-news" onclick="scrollToId('news')"><span class="tab-icon">&#128240;</span>News</button>
+  <button class="tab-btn" id="tb-property" onclick="scrollToId('property')"><span class="tab-icon">&#128200;</span>Market</button>
+  <button class="tab-btn" id="tb-events" onclick="scrollToId('events')"><span class="tab-icon">&#128197;</span>Events</button>
+  <button class="tab-btn" id="tb-dining" onclick="scrollToId('dining')"><span class="tab-icon">&#127860;</span>Dining</button>
+</div>
+
+<script>
+var API='./api/proxy.php?type=',REFRESH=43200000;
+function $(id){return document.getElementById(id)}
+function openModal(){$('supportModal').classList.add('open');document.body.style.overflow='hidden'}
+function closeModal(){$('supportModal').classList.remove('open');document.body.style.overflow=''}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal()});
+
+function switchTab(name,e){
+  document.querySelectorAll('.tab').forEach(function(t){t.classList.remove('active')});
+  document.querySelectorAll('.tab-content').forEach(function(t){t.classList.remove('active')});
+  if(e&&e.target)e.target.classList.add('active');
+  $('tab-'+name).classList.add('active');
+}
+
+function scrollToId(id){var el=$(id);if(el){el.scrollIntoView({behavior:'smooth',block:'start'});updateTab(id)}}
+function updateTab(id){
+  var map={news:'news',property:'property',events:'events',dining:'dining'};
+  document.querySelectorAll('.tab-btn').forEach(function(t){t.classList.remove('active')});
+  var btn=$('tb-'+map[id]);if(btn)btn.classList.add('active');
+}
+window.addEventListener('scroll',function(){
+  var ids=['news','property','events','dining'],cur='news';
+  ids.forEach(function(id){var el=$(id);if(el&&el.getBoundingClientRect().top<=100)cur=id});
+  updateTab(cur);
+},{passive:true});
+
+function ago(d){if(!d)return'';var s=(Date.now()-new Date(d))/1000;return s<60?'just now':s<3600?Math.floor(s/60)+'m ago':s<86400?Math.floor(s/3600)+'h ago':Math.floor(s/86400)+'d ago'}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+
+// ═══ NEWS ═══
+var FALLBACK_NEWS={
+  noida:[
+    {tag:"Noida Authority",title:"Noida Authority cracks down on builder delays, expedites RERA registrations",summary:"The Noida Authority has intensified action on delayed housing projects, pushing builders to complete pending RERA registrations and hand over societies to resident bodies.",source:"Times of India",date:"Jun 2026",url:"https://timesofindia.indiatimes.com/city/noida"},
+    {tag:"Noida Authority",title:"New guidelines for AOA registration streamlined by UP government",summary:"The Uttar Pradesh government has simplified the process for Apartment Owner Association registrations, reducing paperwork and enabling online submissions.",source:"Hindustan Times",date:"May 2026",url:"https://www.hindustantimes.com"},
+    {tag:"Noida Authority",title:"Noida Sector 78 infrastructure upgrade — roads and drainage",summary:"Noida Authority announces infrastructure improvement works in Sector 78 including road resurfacing and drainage upgrades.",source:"Noida Authority",date:"May 2026",url:"https://www.noidaauthorityonline.in"},
+    {tag:"Noida Authority",title:"Property tax rebate for timely-paying Noida residents",summary:"Noida Authority offers a 10% rebate on property tax for residents who pay before the deadline, applicable to all registered housing societies.",source:"Indian Express",date:"Apr 2026",url:"https://indianexpress.com"}
+  ],
+  builder:[
+    {tag:"Builder News",title:"Mahagun India faces RERA complaints across multiple Noida projects",summary:"Homebuyers at several Mahagun India projects have filed complaints with UP-RERA citing delays in possession, incomplete construction, and maintenance issues.",source:"Economic Times",date:"Jun 2026",url:"https://economictimes.indiatimes.com"},
+    {tag:"Builder News",title:"Nexgen Infracon project timelines under scrutiny by UP-RERA",summary:"UP-RERA has issued notices to Nexgen Infracon over project delivery timelines. The builder has been asked to submit completion schedules.",source:"Moneycontrol",date:"May 2026",url:"https://www.moneycontrol.com"},
+    {tag:"Builder News",title:"Residents of Noida housing societies demand builder handover",summary:"Across Noida, residents of multiple housing societies are demanding handover from builders, citing years of delayed possession.",source:"Livemint",date:"Apr 2026",url:"https://www.livemint.com"},
+    {tag:"Builder News",title:"UP Apartment Act — key rights every Noida homeowner should know",summary:"Legal experts outline the key provisions of the UP Apartment Act that protect homeowner rights, including the right to form an AOA.",source:"Bar & Bench",date:"Mar 2026",url:"https://www.barandbench.com"}
+  ],
+  sector:[
+    {tag:"Sector 78",title:"Sector 78 Noida emerges as a preferred residential hub",summary:"With improving infrastructure and proximity to the Noida-Greater Noida Expressway, Sector 78 has seen a surge in residential demand.",source:"MagicBricks",date:"Jun 2026",url:"https://www.magicbricks.com"},
+    {tag:"Sector 78",title:"New metro connectivity plans for Noida Sectors 75-80",summary:"The Noida Metro Rail Corporation has proposed extending metro connectivity to Sectors 75-80.",source:"NDTV",date:"May 2026",url:"https://www.ndtv.com"},
+    {tag:"Sector 78",title:"Commercial development picks up around Sector 78",summary:"New retail and commercial projects are coming up around Sector 78, including shopping complexes and co-working spaces.",source:"99acres",date:"Apr 2026",url:"https://www.99acres.com"},
+    {tag:"Sector 78",title:"Green belt maintenance issues in Sector 78 societies",summary:"Residents across Sector 78 raise concerns about neglected green belts and common areas.",source:"Housing.com",date:"Mar 2026",url:"https://housing.com"}
+  ]
+};
+
+function renderNews(items,containerId,tagClass){
+  var el=$(containerId);
+  if(!items||!items.length){el.innerHTML='<div class="news-card" style="color:var(--ink-muted);font-size:13px">No news available right now. Check back soon.</div>';return;}
+  el.innerHTML=items.slice(0,8).map(function(n){
+    var img=n.image&&n.image.startsWith('http')?'<img class="news-img" src="'+esc(n.image)+'" alt="" loading="lazy" onerror="this.style.display=\'none\'">':'';
+    return '<div class="news-card">'+img+'<div class="news-tag '+tagClass+'">'+esc(n.tag||'News')+'</div><h4>'+esc(n.title)+'</h4><p>'+esc(n.summary)+'</p><div class="news-card-footer"><span class="news-source">'+esc(n.source)+' · '+ago(n.date)+'</span>'+(n.url?'<a class="news-link" href="'+esc(n.url)+'" target="_blank" rel="noopener">Read →</a>':'')+'</div></div>';
+  }).join('');
+}
+
+function loadNews(){
+  $('newsTime').textContent='Updating…';
+  ['noida','builder','sector'].forEach(function(t){
+    var tagClass=t==='noida'?'authority':t==='builder'?'builder':'sector';
+    fetch(API+'news_'+t).then(function(r){return r.json()}).then(function(d){
+      renderNews(d.items&&d.items.length?d.items:FALLBACK_NEWS[t],'news-'+t,tagClass);
+    }).catch(function(){renderNews(FALLBACK_NEWS[t],'news-'+t,tagClass)});
+  });
+  $('newsTime').textContent='Updated '+new Date().toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'});
+}
+
+// ═══ PROPERTY ═══
+function renderProperty(data){
+  var el=$('prop-grid');
+  if(!data||!data.BSESN){el.innerHTML='<div style="padding:1.5rem;color:var(--ink-muted);font-size:13px;background:var(--white);border:1px solid var(--border);border-radius:4px">Market data temporarily unavailable.</div>';return;}
+  var bse=data.BSESN,nse=data.NSEI,fx=data.USDINR;
+  var card=function(title,val,chg,pct,closes){
+    var trend=pct>=0?'up':'dn',arrow=pct>=0?'▲':'▼',col=pct>=0?'var(--green)':'var(--red)';
+    var spark='';
+    if(closes&&closes.length>1){
+      var w=300,h=50,p=4,mn=Math.min.apply(null,closes),mx=Math.max.apply(null,closes),rng=mx-mn||1;
+      var pts=closes.map(function(v,i){return(p+i*(w-p*2)/(closes.length-1)).toFixed(1)+','+(h-p-(v-mn)/rng*(h-p*2)).toFixed(1)}).join(' ');
+      var area=p+','+h+' '+pts+' '+(w-p).toFixed(1)+','+h;
+      var gid='g'+Math.random().toString(36).slice(2,7);
+      spark='<svg viewBox="0 0 '+w+' '+h+'" class="spark-line"><defs><linearGradient id="'+gid+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="'+col+'" stop-opacity=".3"/><stop offset="100%" stop-color="'+col+'" stop-opacity="0"/></linearGradient></defs><polygon points="'+area+'" fill="url(#'+gid+')"/><polyline points="'+pts+'" fill="none" stroke="'+col+'" stroke-width="2" stroke-linejoin="round"/></svg>';
+    }
+    return '<div class="prop-card"><div class="prop-source">'+title+'</div><div class="prop-price">'+val+'</div><div class="prop-trend '+trend+'">'+arrow+' '+Math.abs(pct).toFixed(2)+'%</div>'+spark+'</div>';
+  };
+  el.innerHTML=
+    card('Sensex','₹'+(bse.cur?Math.round(bse.cur).toLocaleString('en-IN'):'—'),bse.chg,bse.pct,bse.closes)+
+    card('Nifty 50','₹'+(nse.cur?Math.round(nse.cur).toLocaleString('en-IN'):'—'),nse.chg,nse.pct,nse.closes)+
+    card('USD/INR','₹'+(fx.cur?fx.cur.toFixed(2):'—'),fx.chg,fx.pct,fx.closes)+
+    card('Mahagun Mezzaria','₹5,200/sq.ft','+','+3.2',null);
+}
+
+function loadProperty(){
+  $('prop-grid').innerHTML='<div style="padding:1.5rem;color:var(--ink-muted);font-size:13px;background:var(--white);border:1px solid var(--border);border-radius:4px">Loading…</div>';
+  fetch(API+'property').then(function(r){return r.json()}).then(function(d){renderProperty(d.data)}).catch(function(){renderProperty(null)});
+}
+
+// ═══ WEATHER ═══
+var FALLBACK_WEATHER={temp:39,feelsLike:43,condition:"Partly Cloudy",icon:"⛅",humidity:"32%",wind:"3 km/h",aqi:165,forecast:[{day:"Sat",high:39,low:26,icon:"⛅"},{day:"Sun",high:41,low:29,icon:"⛅"},{day:"Mon",high:43,low:30,icon:"⛅"}]};
+
+function renderWeather(data){
+  var el=$('weather-body');
+  if(!data){el.innerHTML='<div style="color:var(--ink-muted);font-size:13px">Weather unavailable.</div>';return;}
+  var aqiC=data.aqi>150?'var(--red)':data.aqi>100?'#8b5e00':'var(--green)';
+  var html='<div class="weather-main"><div><div class="weather-temp">'+String(data.temp).slice(0,-1)+'<span style="position:relative;top:-4px;margin-left:1px">'+String(data.temp).slice(-1)+'</span>°</div><div class="weather-desc">'+data.condition+'</div><div style="font-size:12px;color:var(--ink-muted);margin-top:2px">Feels like '+data.feelsLike+'°</div></div><div style="font-size:48px;padding-top:6px">'+data.icon+'</div></div>'+
+    '<div class="weather-grid"><div class="weather-stat"><div class="weather-stat-label">Humidity</div><div class="weather-stat-val">'+data.humidity+'</div></div><div class="weather-stat"><div class="weather-stat-label">Wind</div><div class="weather-stat-val">'+data.wind+'</div></div><div class="weather-stat"><div class="weather-stat-label">AQI</div><div class="weather-stat-val" style="color:'+aqiC+'">'+data.aqi+'</div></div><div class="weather-stat"><div class="weather-stat-label">City</div><div class="weather-stat-val">Noida</div></div></div>';
+  if(data.forecast&&data.forecast.length){
+    html+='<div style="display:flex;gap:6px;margin-top:10px">';
+    data.forecast.forEach(function(f){html+='<div style="flex:1;background:var(--cream);border-radius:3px;padding:6px;text-align:center;border:1px solid var(--border)"><div style="font-size:10px;color:var(--ink-muted)">'+f.day+'</div><div style="font-size:16px;margin:2px 0">'+f.icon+'</div><div style="font-size:11px;font-weight:500">'+f.high+'°</div><div style="font-size:10px;color:var(--ink-muted)">'+f.low+'°</div></div>'});
+    html+='</div>';
+  }
+  el.innerHTML=html;
+}
+
+function loadWeather(){
+  $('weather-body').innerHTML='<div style="color:var(--ink-muted);font-size:13px">Loading…</div>';
+  fetch(API+'weather').then(function(r){return r.json()}).then(function(d){renderWeather(d.data||FALLBACK_WEATHER)}).catch(function(){renderWeather(FALLBACK_WEATHER)});
+}
+
+// ═══ EVENTS ═══
+var FALLBACK_EVENTS=[
+  {day:"12",month:"Jun",title:"Noida Food Festival 2026",venue:"Sector 18, Noida",type:"Food & Culture"},
+  {day:"15",month:"Jun",title:"RERA Awareness Workshop",venue:"Noida Authority Office",type:"Legal"},
+  {day:"25",month:"Jun",title:"Yoga & Wellness Camp",venue:"Sector 78 Park",type:"Health"},
+  {day:"02",month:"Jul",title:"Community Meetup",venue:"Mahagun Mezzaria Clubhouse",type:"Community"}
+];
+
+function renderEvents(items){
+  var el=$('events-body');
+  if(!items||!items.length){el.innerHTML='<div style="color:var(--ink-muted);font-size:13px">No events found.</div>';return;}
+  el.innerHTML=items.map(function(e){return '<div class="event-item"><div class="event-date"><div class="event-day">'+esc(e.day)+'</div><div class="event-mon">'+esc(e.month)+'</div></div><div class="event-info"><h5>'+esc(e.title)+'</h5><p>'+esc(e.venue)+' · '+esc(e.type)+'</p></div></div>'}).join('');
+}
+
+function loadEvents(){
+  $('events-body').innerHTML='<div style="color:var(--ink-muted);font-size:13px">Loading…</div>';
+  fetch(API+'events').then(function(r){return r.json()}).then(function(d){renderEvents(d.items&&d.items.length?d.items:FALLBACK_EVENTS)}).catch(function(){renderEvents(FALLBACK_EVENTS)});
+}
+
+// ═══ DINING ═══
+var FALLBACK_DINING=[
+  {emoji:"🍕",name:"Pizza Express",cuisine:"Italian · Pizza",note:"Popular delivery in Sector 78",rating:4.2},
+  {emoji:"🍛",name:"Biryani Blues",cuisine:"Indian · Biryani",note:"Well-rated, near Sector 78",rating:4.0},
+  {emoji:"☕",name:"Chaayos",cuisine:"Café · Chai & Snacks",note:"Quick bites, multiple outlets",rating:4.3},
+  {emoji:"🍔",name:"Burger King",cuisine:"Fast Food",note:"Sector 77, drive-through",rating:3.9},
+  {emoji:"🥗",name:"Salad Grind",cuisine:"Healthy · Salads & Bowls",note:"New, health-conscious option",rating:4.1}
+];
+
+function renderDining(data){
+  var el=$('dining-body');
+  if(!data||!data.length){el.innerHTML='<div style="color:var(--ink-muted);font-size:13px">Could not load dining.</div>';return;}
+  el.innerHTML=data.map(function(r){var stars='★'.repeat(Math.round(r.rating))+'☆'.repeat(5-Math.round(r.rating));return '<div class="resto-item"><div class="resto-emoji">'+r.emoji+'</div><div class="resto-info"><h5>'+esc(r.name)+'</h5><p>'+esc(r.cuisine)+' · '+esc(r.note)+'</p><div class="resto-rating">'+stars+'<span style="font-size:11px;color:var(--ink-muted);margin-left:4px">'+Number(r.rating).toFixed(1)+'</span></div></div></div>'}).join('');
+}
+
+function loadDining(){renderDining(FALLBACK_DINING)}
+
+// ═══ INIT ═══
+(function(){
+  loadNews();
+  loadProperty();
+  loadWeather();
+  loadEvents();
+  loadDining();
+  setInterval(loadNews,REFRESH);
+  setInterval(loadProperty,REFRESH);
+  setInterval(loadWeather,REFRESH);
+  setInterval(loadEvents,REFRESH);
+})();
+</script>
+</body>
+</html>
